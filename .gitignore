@@ -1,0 +1,22 @@
+﻿# Dependencias y builds React Native / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+
+# Artefactos nativos
+android/app/build/
+ios/build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.log
+.DS_Store
+Thumbs.db
